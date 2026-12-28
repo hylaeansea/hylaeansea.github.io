@@ -61,4 +61,3 @@ So there were the data vagabonds, people that would travel from town to town, ci
 [^2]: "Sufficiently advanced technology is indistinguishable from magic" Arthur C Clarke
 [^3]: Ivan Illich *Tools for Conviviality*
 [^4]: https://hemstacks.antikythera.org/
-[^5]: https://superdark.antikythera.org/
